@@ -1,109 +1,47 @@
-# Mission!
+**English** · [简体中文](README.zh-CN.md)
 
-## Runtime Environment
+# Mission
 
-- **Browser** (Google, Firefox, Safari)
+Create a story with a cover image, open a room and invite readers to discuss it. People in the room can draw on the same picture while they chat.
 
+![Story room](img/Room_Chat.png)
 
+## Local setup
 
-## Screenshots
+1. Install the Node.js dependencies with `npm install`.
+2. Start MongoDB and check the connection at `mongodb://localhost:27017/mission`.
+3. Run `npm start`. Open the [app](http://localhost:3000/) or the [Swagger API](http://localhost:3000/swagger/).
 
+## Inside a room
 
+Express and Mongoose store stories and rooms. Socket.IO handles live messages and presence. The browser uses Canvas for annotations, IndexedDB for local history and a service worker for offline access. The original app also supports local uploads and Google Knowledge Graph lookups.
 
-### Web Application
+## Screenshots and architecture
 
 ![Index](img/Index.png)
 
-
-
 ![Story_List](img/Story_List.png)
-
-
-
-### Create Your Story
 
 ![Create_Story](img/Create_Story.png)
 
-
-
 ![Preview_Create_Story](img/Preview_Create_Story.png)
-
-
 
 ![Story_Detail](img/Story_Detail.png)
 
-
-
 ![Create_Room](img/Create_Room.png)
-
-### Interact In A Room
-
-![Room_Chat](img/Room_Chat.png)
 
 
 
 ![Leave_Room](img/Leave_Room.png)
 
-
-
-### Support Offline
-
 ![Offline](img/Offline.png)
-
-
 
 ![Offline_To_Online](img/Offline_To_Online.png)
 
-
-
-## Architecture Design
-
 <img src="img/image-20220428205739980.png" alt="image-20220428205739980" style="zoom:50%;" />
 
-## Setup Step
-1. Use `nmp install` to install packages
-2. Use `mongodb://localhost:27017/mission` to connect to mongoDB
-3. Use `nmp start` to start 
-4. Browse http://localhost:3000/  
-5. Browse http://localhost:3000/swagger/
+## Development logs
 
-
-## Tech Stack
-
-Language: **Javascript (>=ES6)**
-
-UI: **Bootstrap 5.0**
-
-Server: **Express**
-
-Database: **MongoDB**
-
-Other Libraries: **Axios**, **JQuery**, **Mongoose**
-
-
-
-## Feature List
-
-### Completed ✅
-
-1. Browse the stories created by various users 
-2. Browse specific story details and related rooms list
-3. Create rooms in a specific story 
-4. Create a new story with title, description, author name, and story image 
-5. Make annotations on the picture in the chat room 
-6. Different users can chat in the same room in real time
-7. Use Google Knowledge Graph to search for keywords in the room and get a list of relevant Knowledge Graph content cards
-8. Store the history messages and annotation into the IndexDB 
-9. File uploaded from local 
-10. Display the online users of the room in real time
-11. Support offline mode
-12. Render room information 
-13. Support service worker
-14. Provide the javascript document in terms of javadoc
-15. Export the swagger document offline
-
-
-## Development Logs
 
 - **Version**: `Beta 3.0` (Current)
 
